@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ultratertwist19.github.io/destiny-2-aimbot-esp-windows-aim-assist-layer/sitemap.xml
